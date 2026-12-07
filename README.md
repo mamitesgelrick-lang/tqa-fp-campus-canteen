@@ -6,7 +6,7 @@
 | Test Lead | Glyzelle Laresma | @glyyiii |
 | Developer | Gelrick Mamites | [@mamitesgelrick@gmail.com] |
 | Manual & Non-Functional Tester | Mary Faith Lirasan | [@Faith-lirasan] |
-| Automation Tester | Zyra Marie Glipa | [@zipsieee|
+| Automation Tester | Zyra Marie Glipa | [@zipsieee](https://github.com/zipsieee) |
 
 ## Stack
 - **Backend:** Python (FastAPI, SQLite)
