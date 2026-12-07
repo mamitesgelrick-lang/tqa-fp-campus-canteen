@@ -16,7 +16,7 @@
 ## How to Run
 1. **Backend:** `cd app/backend`, activate `venv`, run `uvicorn main:app --reload`.
 2. **Frontend:** `cd app/frontend`, run `npx serve .`
-3. **Tests:** `pytest ../../tests/unit/test_api.py` and `python -m robot ../../tests/robot/`
+3. **Tests:** `pytest ../../tests/unit/test_api.py` and `python -m robot ../../tests/robot/`.
 
 ## Documentation
 See the `/docs` folder for Test Plans, Test Cases, RTM, and Test Summary Reports.
