@@ -4,7 +4,7 @@
 | Role | Name | GitHub |
 |------|------|--------|
 | Test Lead | Glyzelle Laresma | @glyyiii |
-| Developer | Gelrick Mamites | [@mamitesgelrick@gmail.com] |
+| Developer | Gelrick Mamites | [@mamitesgelrick-lang] |
 | Manual & Non-Functional Tester | Mary Faith Lirasan | [@Faith-lirasan] |
 | Automation Tester | Zyra Marie Glipa | [@zipsieee](https://github.com/zipsieee) |
 
@@ -14,7 +14,7 @@
 - **Testing:** Pytest, Robot Framework, Postman
 
 ## How to Run
-1. **Backend:** `cd app/backend`, activate `venv`, run `uvicorn main:app --reload`
+1. **Backend:** `cd app/backend`, activate `venv`, run `uvicorn main:app --reload`.
 2. **Frontend:** `cd app/frontend`, run `npx serve .`
 3. **Tests:** `pytest ../../tests/unit/test_api.py` and `python -m robot ../../tests/robot/`
 
